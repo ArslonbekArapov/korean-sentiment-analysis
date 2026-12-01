@@ -1,0 +1,70 @@
+{
+  "baseline": {
+    "n": 49997,
+    "accuracy": 0.8697,
+    "precision": 0.8739,
+    "recall": 0.8661,
+    "f1": 0.87,
+    "confusion_matrix": [
+      [
+        21681,
+        3145
+      ],
+      [
+        3370,
+        21801
+      ]
+    ],
+    "roc_auc": 0.9411,
+    "latency_single_cpu": {
+      "p50_ms": 1.26,
+      "p95_ms": 1.71
+    }
+  },
+  "transformer": {
+    "n": 49997,
+    "accuracy": 0.854,
+    "precision": 0.8385,
+    "recall": 0.8794,
+    "f1": 0.8585,
+    "confusion_matrix": [
+      [
+        20561,
+        4265
+      ],
+      [
+        3035,
+        22136
+      ]
+    ],
+    "roc_auc": 0.9335,
+    "latency_single_cpu": {
+      "p50_ms": 2.77,
+      "p95_ms": 4.53
+    }
+  },
+  "ensemble_avg": {
+    "n": 49997,
+    "accuracy": 0.8715,
+    "precision": 0.8654,
+    "recall": 0.8819,
+    "f1": 0.8735,
+    "confusion_matrix": [
+      [
+        21372,
+        3454
+      ],
+      [
+        2973,
+        22198
+      ]
+    ],
+    "roc_auc": 0.9437
+  },
+  "agreement": {
+    "both_correct": 40697,
+    "only_baseline": 2785,
+    "only_transformer": 2000,
+    "both_wrong": 4515
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "model": "bert-scratch-4L-256H",
+  "params_millions": 7.34,
+  "device": "cpu",
+  "train_rows": 131563,
+  "epochs": 3,
+  "lr": 0.0005,
+  "max_len": 64,
+  "train_seconds": 2684.3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.417,
+      "val_accuracy": 0.8484,
+      "val_f1": 0.842
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2889,
+      "val_accuracy": 0.857,
+      "val_f1": 0.8606
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2101,
+      "val_accuracy": 0.8604,
+      "val_f1": 0.8598
+    }
+  ],
+  "validation": {
+    "n": 14619,
+    "accuracy": 0.857,
+    "precision": 0.8367,
+    "recall": 0.8859,
+    "f1": 0.8606,
+    "confusion_matrix": [
+      [
+        6076,
+        1259
+      ],
+      [
+        831,
+        6453
+      ]
+    ],
+    "roc_auc": 0.9354
+  },
+  "test": {
+    "n": 49997,
+    "accuracy": 0.854,
+    "precision": 0.8385,
+    "recall": 0.8794,
+    "f1": 0.8585,
+    "confusion_matrix": [
+      [
+        20561,
+        4265
+      ],
+      [
+        3035,
+        22136
+      ]
+    ],
+    "roc_auc": 0.9335
+  }
+}

@@ -1,0 +1,8 @@
+# Core: data, baseline model and API (enough to serve the TF-IDF baseline)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+pandas>=2.1
+numpy>=1.26
+scikit-learn==1.9.1  # pinned: artifacts/baseline/model.joblib was saved with this version
+joblib>=1.3

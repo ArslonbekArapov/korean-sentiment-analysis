@@ -1,0 +1,41 @@
+{
+  "model": "tfidf_char+word_logreg",
+  "train_rows": 131563,
+  "train_seconds": 39.8,
+  "validation": {
+    "n": 14619,
+    "accuracy": 0.8725,
+    "precision": 0.87,
+    "recall": 0.8748,
+    "f1": 0.8724,
+    "confusion_matrix": [
+      [
+        6383,
+        952
+      ],
+      [
+        912,
+        6372
+      ]
+    ],
+    "roc_auc": 0.9449
+  },
+  "test": {
+    "n": 49997,
+    "accuracy": 0.8697,
+    "precision": 0.8739,
+    "recall": 0.8661,
+    "f1": 0.87,
+    "confusion_matrix": [
+      [
+        21681,
+        3145
+      ],
+      [
+        3370,
+        21801
+      ]
+    ],
+    "roc_auc": 0.9411
+  }
+}

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+data/raw/
+# Small trained models (18 MB + 29 MB) ARE committed so the Docker image works out of the box.
+# Bigger checkpoints (e.g. fine-tuned KcELECTRA, ~500 MB) must go to the Hugging Face Hub instead.
+artifacts/kcelectra/
